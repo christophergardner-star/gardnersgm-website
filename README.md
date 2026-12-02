@@ -24,7 +24,7 @@
 ```powershell
 cd C:\GGM-Hub\mobile
 npm install
-npx eas login                     # chrisgardner / @Cruxy2025!
+npx eas login
 npx eas build --platform android --profile preview --non-interactive
 # Wait for build (~5-10 min), download APK from Expo dashboard, then:
 adb install -r <path-to-downloaded.apk>
